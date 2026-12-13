@@ -1,6 +1,6 @@
 cask "maggie" do
-  version "0.31.4"
-  sha256 "65f7bf2e8582814fd197c81e065a3acfc3ae55b82d95865a640bad2868831536"
+  version "0.31.5"
+  sha256 "3af33213fbbedd863ba8dda3443735a59b8a69d567b30b3702dee5ec579fe055"
 
   url "https://github.com/marciosete/maggie/releases/download/v#{version}/Maggie.dmg"
   name "Maggie"
